@@ -3,7 +3,7 @@ rg = {
     resource_group_name = "rg1"
     location            = "East US"
   }
-   rg2 = {
+  rg2 = {
     resource_group_name = "rg2"
     location            = "East US"
   }
